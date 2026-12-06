@@ -61,6 +61,7 @@ fadein_time = 0.25
 fadeout_time = 0.3
 
 [resource]
+graph_offset = Vector2(-127.86118, 7.9768553)
 nodes/output/position = Vector2(1000, 100)
 nodes/Loco/node = SubResource("AnimationNodeBlendSpace1D_y5m5g")
 nodes/Loco/position = Vector2(0, 0)
